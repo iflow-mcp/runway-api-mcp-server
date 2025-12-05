@@ -1,5 +1,5 @@
 {
-  "name": "runway-api-mcp-server",
+  "name": "@iflow-mcp/runway-api-mcp-server",
   "version": "1.0.0",
   "type": "module",
   "main": "index.js",

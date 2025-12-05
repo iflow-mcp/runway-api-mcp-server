@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import "dotenv/config";
 import fetch, { RequestInit } from "node-fetch";
 import { z } from "zod";
